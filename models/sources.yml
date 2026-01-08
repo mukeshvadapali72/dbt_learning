@@ -1,0 +1,9 @@
+version: 2
+
+sources:
+  - name: demo # Logical name for the source schema
+    database: demo     # Optional: specify if different from your target database
+    schema: demo_schema    # Optional: specify if different from the name
+    tables:
+      - name: bike  # Name of the raw table in the database
+      - name: weather # Another raw table name
